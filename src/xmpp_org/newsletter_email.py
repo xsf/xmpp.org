@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 """In order to have newsletter e-mails formatted properly,
 we need to add inline style attributes to some elements.
 This tool takes a post URL for input, processes its HTML,
@@ -65,7 +63,7 @@ def process(input_url: str) -> None:
     )
 
 
-if __name__ == "__main__":
+def convert_newsletter_to_email() -> None:
     print(50 * "=")
     print(
         "This tool processes newsletter posts for emails.\n"
