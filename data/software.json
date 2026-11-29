@@ -1691,6 +1691,15 @@
     },
     {
         "categories": [
+            "client"
+        ],
+        "doap": "https://raw.githubusercontent.com/CyberHayq/Tatrak/main/tatrak.doap",
+        "name": "Tatrak",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
             "server"
         ],
         "doap": "https://raw.githubusercontent.com/tigase/tigase-server/master/tigase-server.doap",
