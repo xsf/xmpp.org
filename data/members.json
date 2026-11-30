@@ -92,13 +92,9 @@
             ]
         },
         {
-            "name": "Dan Caseley",
-            "introduction": "**Dan Caseley** is a regular contributor to the [Openfire](https://www.igniterealtime.org/projects/openfire/) project, and an author and contributor in Openfire's plugin ecosystem. Initially involved in XMPP implementations at work, Dan is now a contributor in both his professional and personal life as part of the OSS community.",
+            "name": "Dan Caseley",            
             "jids": [
                 "dan.caseley@igniterealtime.org"
-            ],
-            "roles": [
-                "council"
             ]
         },
         {
@@ -118,6 +114,9 @@
             "name": "Dave Cridland",
             "jids": [
                 "dwd@dave.cridland.net"
+            ],
+            "roles": [
+                "board"
             ]
         },
         {
@@ -317,12 +316,8 @@
         },
         {
             "name": "Mickaël Rémond",
-            "introduction": "**Mickaël Rémond** is a long-time open-source contributor and a key figure in the XMPP ecosystem. He is the founder and CEO of [ProcessOne](https://www.process-one.net/) and a principal architect of ejabberd, one of the most widely deployed open-source XMPP servers. Involved with XMPP since 2000, he has served for many years on the Board of Directors of the XMPP Standards Foundation (XSF), where he helps guide the development of open, interoperable real-time communication standards.",
             "jids": [
                 "mremond@process-one.net"
-            ],
-            "roles": [
-                "board"
             ]
         },
         {
@@ -382,6 +377,9 @@
             "name": "Badri Sunderarajan",
             "jids": [
                 "badrihippo@disroot.org"
+            ],
+            "roles": [
+                "council"
             ]
         },
         {
