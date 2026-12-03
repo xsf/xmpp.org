@@ -23,9 +23,9 @@ The Board of Directors of the XMPP Standards Foundation oversees the business af
 
 - {{< member-introduction member="Guus der Kinderen" >}}
 - {{< member-introduction member="Ralph Meijer" >}}
-- {{< member-introduction member="Mickaël Rémond" >}}
 - {{< member-introduction member="Florian Schmaus" >}}
 - {{< member-introduction member="Arne-Bruen Vogelsang" >}}
+- {{< member-introduction member="Dave Cridland" >}}
 
 ## The Council{#council}
 
@@ -35,8 +35,8 @@ The Council is elected by the members of the XMPP Standards Foundation. In the i
 
 The Council consists of the following individuals:
 
-- {{< member-introduction member="Dan Caseley" >}}
 - {{< member-introduction member="Daniel Gultsch" >}}
 - {{< member-introduction member="Marvin Wissfeld" >}}
 - {{< member-introduction member="Stephen Paul Weber" >}}
 - {{< member-introduction member="Jérôme Poisson" >}}
+- {{< member-introduction member="Badri Sunderarajan" >}}
