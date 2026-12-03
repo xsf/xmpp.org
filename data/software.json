@@ -975,10 +975,14 @@
     },
     {
         "categories": [
-            "client"
+            "client",
+            "component",
+            "integrated-platform",
+            "library",
+            "tool"
         ],
-        "doap": "/hosted-doap/libervia.doap",
-        "name": "Libervia (formerly Salut \u00e0 Toi)",
+        "doap": "https://www.goffi.org/forge/goffi/libervia-backend/raw/branch/main/libervia.doap",
+        "name": "Libervia",
         "platforms": [],
         "url": null
     },
