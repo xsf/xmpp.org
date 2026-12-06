@@ -44,7 +44,7 @@ See also the [XMPP Events page](/community/events/).
 - [Fluux Messenger](https://github.com/processone/fluux-messenger/blob/main/README.md), has released versions [0.18.2](https://github.com/processone/fluux-messenger/releases/tag/v0.18.2), [0.18.3](https://github.com/processone/fluux-messenger/releases/tag/v0.18.3) and [0.19.0](https://github.com/processone/fluux-messenger/releases/tag/v0.19.0) of its modern, cross-platform XMPP client for communities and organisations. Please, go straight to the [full changelog](https://github.com/processone/fluux-messenger/blob/main/CHANGELOG.md) for all the details.
 - [Gajim](https://gajim.org/) has released version [2.7.0](https://gajim.org/posts/2026-11-03-gajim-2.7.0-released/) of its free and fully featured chat app for XMPP. This release comes with a better macOS integration, simplified message selection, and a large collection of bug fixes and general improvements. Thank you for all your contributions!
 
-{{ TBD Image }}
+{{< figure src="/images/newsletter/2026-12/gajim-xmpp-address-completion.png" caption="Gajim adds XMPP address completion" >}}
 
 - [Kaidan](https://www.kaidan.im/) has released version [0.17.0](https://www.kaidan.im/2026/11/05/kaidan-0.17.0/) of its user-friendly and modern chat app for XMPP. This release brings two new XEP implementations: support for reporting spam/abusive senders/messages ([XEP-0377](/extensions/xep-0377.html): Blocking Command Reports) and retracting messages ([XEP-0424](/extensions/xep-0424.html): Message Retraction), among many new features and bug fixes. You can find a detailed list of new features and bugfixes in the [changelog](https://invent.kde.org/network/kaidan/-/blob/master/NEWS.md).
 - [Profanity](https://profanity-im.github.io/) has released versions [0.19.0](https://github.com/profanity-im/profanity/releases/tag/0.19.0) and [0.20.0](https://github.com/profanity-im/profanity/releases/tag/0.20.0) of its console based XMPP client written in C. These releases bring a rather large list of new features, bug fixes, documentation and notes on code refactoring among other interesting tid bits of information. Please make sure to read the [changelog](https://github.com/profanity-im/profanity/blob/master/CHANGELOG) for all the details. The Profanity team also published several more blogposts in a [development update 2026 catch-up series in their blog](https://profanity-im.github.io/blog/post/index.html).
@@ -52,7 +52,7 @@ See also the [XMPP Events page](/community/events/).
 - [Wimsy](https://github.com/dwd/Wimsy/blob/main/README.md), has released version [0.0.6](https://github.com/dwd/Wimsy/releases/tag/v0.0.6) of it cross-platform XMPP client built with Flutter.
 - [Cheogram](https://cheogram.com): The Cheogram Android 2.19.4-fdroid version has been rebased on a newer upstream and with many bugfixes. The [Cheogram Webclient](https://app.cheogram.com) is now in Beta after three years! Web version requires websocket support on the server, Tauri build works with standard XMPP. Snikket compatible servers are recommended here in general. Releases and Tauri builds available for free during the [beta listed as "demo"](https://mboa-dev.itch.io/cheogram).
 
-{{ TBD Image }}
+{{< figure src="/images/newsletter/2026-12/cheogram_WWW.png" caption="Cheogram Webclient impressions" >}}
 
 Find more [XMPP Clients](/software/?category=clients).
 
@@ -85,7 +85,7 @@ Find more [XMPP Libraries & Tools](/software/?category=libraries).
 The XMPP Standards Foundation (XSF) is excited to announce the [30th XMPP Summit taking place in Brussels](https://xmpp.org/2026/11/xmpp-summit-30/), Belgium next year - just before FOSDEM 2027.
 The XSF invites everyone interested in development of the XMPP protocol to attend, and discuss all things XMPP - both in person and remotely!
 
-{{ TBD Image }}
+{{< figure src="/images/promo/xmpp_summit_30_source.svg" alt="The XMPP Summit 30 banner with the XMPP Logo and the date 28-29 Jan '27." >}}
 
 ### XMPP Software comparison
 
@@ -93,7 +93,7 @@ The [XMPP Software comparison](https://xmpp.org/software/software-comparison/) h
 Find the XMPP software that suits you best!
 Many thanks to the contributors Asish and [cal0pteryx](https://liberapay.com/cal0pteryx/).
 
-{{ TBD Image }}
+{{< figure src="/images/newsletter/2026-12/2026-12_software_comparision.png" caption="The XMPP Software Comparison showing now the Compliance Suite status" >}}
 
 ---
 
