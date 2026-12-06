@@ -23,8 +23,8 @@ dependencies = [
 [dependency-groups]
 dev = [
   "pre-commit==4.7.0",
-  "ruff==0.17.3",
-  "ty==0.0.97",
+  "ruff==0.17.6",
+  "ty==1.1.0",
 ]
 
 [project.scripts]
