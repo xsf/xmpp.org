@@ -2,7 +2,7 @@
 title: The XMPP Newsletter November 2026
 date: 2026-12-07T15:00:00
 categories: ['Newsletter']
-summary: "TBD"
+summary: "In this Newsletter edition: Multiple XMPP Events upcoming, Matthew Wild interview on Prosody and Snikket, almost ten XMPP Client updates and also updates on six XEPs! And you can access a new XMPP Newsletter RSS feed."
 ---
 
 {{< figure src="/images/newsletter/xmpp_newsletter_banner.jpg" caption="XMPP Newsletter Banner" >}}
@@ -18,7 +18,11 @@ If you are happy with the services and software you may be using, please conside
 Interested in contributing to the [XSF Communication Team](/about/xsf/comm-team/)?
 Read more [at the bottom](#help-us-to-build-the-newsletter).
 
-## Events
+## Info: XMPP Newsletter only RSS Feed
+
+You can access the XMPP Newsletter now through a dedicated RSS feed, too!
+
+## XMPP Events
 
 {{< event type="Conference" location="Hamburg" title="XMPP Assembly at 40th Chaos Communication Congress (40C3)" start_date="2026-12-27" end_date="2026-12-30" url="/2026/11/xmpp-assembly-at-the-40th-chaos-communication-congress-40c3/" >}}
 {{< event type="Summit" location="Brussels" title="XMPP Summit 30" start_date="2027-01-28" end_date="2027-01-29" url="/2026/11/xmpp-summit-30/" >}}
@@ -27,18 +31,17 @@ Read more [at the bottom](#help-us-to-build-the-newsletter).
 
 See also the [XMPP Events page](/community/events/).
 
-## Videos and Talks
+## XMPP Videos and Talks
 
 - [Matthew Wild on Prosody and Snikket](https://gultsch.video/w/jzCyAMDijjXKaNZEqCSUaG) - In this special bonus episode of NET⫽SPLIT, Daniel is in London for an XMPP Sprint and interviews Matthew Wild, the developer of Prosody, about how he got started with XMPP, the early days of the XMPP Standards Foundation and his latest project 'Snikket'.
 
-## Articles
+## XMPP Articles
 
 - [London Sprint Review](https://polarian.dev/posts/2026-11-13-lxs-review.html) by [Polarian](https://polarian.dev) who is telling about his experience in co-organising a sprint from his point of view.
-- [Fluux Messenger 0.18.3: join the iOS beta, and see your unread conversations at a glance](https://www.process-one.net/blog/fluux-messenger-0-18-3-ios/), by [Mickaël Rémond](https://www.process-one.net/author/mremond/) for the [ProcessOne Blog](https://www.process-one.net/blog/).
 
-## Software news
+## XMPP Software News
 
-### Clients and applications
+### XMPP Clients and Applications
 
 - [Conversations](https://conversations.im/) versions 2.21.1 through 2.21.5 introduced OAuth support, making it the first XMPP client to offer this feature. The updates also make Google push notifications available as an opt-in option in the F-Droid flavor and fix PGP-encrypted file transfers. Additionally, several minor security fixes were applied across these releases, including vulnerabilities uncovered by third-party LLM analysis. ([2.21.1](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.1), [2.21.2](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.2), [2.21.3](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.3), [2.21.4](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.4), [2.21.5](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.5))
 - [Fluux Messenger](https://github.com/processone/fluux-messenger/blob/main/README.md), has released versions [0.18.2](https://github.com/processone/fluux-messenger/releases/tag/v0.18.2), [0.18.3](https://github.com/processone/fluux-messenger/releases/tag/v0.18.3) and [0.19.0](https://github.com/processone/fluux-messenger/releases/tag/v0.19.0) of its modern, cross-platform XMPP client for communities and organisations. Please, go straight to the [full changelog](https://github.com/processone/fluux-messenger/blob/main/CHANGELOG.md) for all the details.
@@ -57,7 +60,7 @@ See also the [XMPP Events page](/community/events/).
 
 Find more [XMPP Clients](/software/?category=clients).
 
-### Servers
+### XMPP Servers
 
 - [Lonewolf 0.3.0](https://github.com/lonewolf-im/lonewolf/releases/tag/v0.3.0) has been released. This release now supports federation and direct TLS.
 - [MongooseIM](https://www.erlang-solutions.com/technologies/mongooseim/) has released versions [6.11.0](https://github.com/esl/MongooseIM/releases/tag/6.11.0) of their enterprise instant messaging solution. You can read all the details in the [changelog](https://github.com/esl/MongooseIM/blob/master/CHANGELOG.md).
@@ -65,7 +68,7 @@ Find more [XMPP Clients](/software/?category=clients).
 
 Find more [XMPP Servers](/software/?category=servers).
 
-### Libraries & Tools
+### XMPP Libraries & Tools
 
 - [peertube-plugin-livechat](https://github.com/JohnXLivingston/peertube-plugin-livechat/blob/main/README.md), a plug-in meant to provide a chat system for [Peertube](https://joinpeertube.org/) videos, versions [15.0.0](https://github.com/JohnXLivingston/peertube-plugin-livechat/releases/tag/v15.0.0) has been released. You can read all the details in the [changelog](https://github.com/JohnXLivingston/peertube-plugin-livechat/blob/main/CHANGELOG.md).
 - [python-nbxmpp](https://dev.gajim.org/gajim/python-nbxmpp/-/blob/master/README.md), a Python library that provides a way for Python applications to use the XMPP network, version [7.5.0](https://gitlab.com/gajim/python-nbxmpp/-/releases/7.5.0) has been released. Full details on the [changelog](https://dev.gajim.org/gajim/python-nbxmpp/-/blob/master/ChangeLog?ref_type=heads).
@@ -186,7 +189,7 @@ Please share the news on other networks:
 
 {{< newsletter-subscribe >}}
 
-Also check out our [RSS Feed](/feeds/all.atom.xml)!
+Also check out our [RSS Feed](/feeds/all.atom.xml) as well as the dedicated [XMPP Newsletter RSS feed]()!
 
 Looking for job offers or want to hire a professional consultant for your XMPP project?
 Visit our [XMPP job board](https://xmpp.work/).
