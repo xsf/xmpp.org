@@ -72,7 +72,7 @@ Find more [XMPP Servers](/software/?category=servers).
 - [slixmpp 1.18.0](https://blog.mathieui.net/en/slixmpp-1-18.html) has been released.
 - [strophejs](https://github.com/strophe/strophejs/blob/master/README.md), a JavaScript library for speaking XMPP via BOSH ([XEP-0124](/extensions/xep-0124.html) and [XEP-0206](/extensions/xep-0206.html)) and [WebSockets](/rfcs/#7395), version [6.0.0](https://github.com/strophe/strophejs/releases/tag/v6.0.0) has been released. The release comes with many fixes and notices on **breaking changes**. You can read the full [changelog](https://github.com/strophe/strophejs/blob/master/CHANGELOG.md) for all the details.
 - [xmpp-rs](https://gitlab.com/xmpp-rs/xmpp-rs/-/blob/main/README.md) has released [jid-0.12.4](https://gitlab.com/xmpp-rs/xmpp-rs/-/tags/jid-0.12.4), an updated version of their Jabber ID parsing library.
-- [Borogove](https://borogove.dev) Alpha 2 released.
+- [Borogove](https://borogove.dev), the SDK that makes it easy to build your own custom chat experience on top of any Snikket-compatible server, has released alpha 2 released.
 
 Find more [XMPP Libraries & Tools](/software/?category=libraries).
 
