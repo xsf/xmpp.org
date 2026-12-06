@@ -20,10 +20,9 @@ Read more [at the bottom](#help-us-to-build-the-newsletter).
 
 ## Events
 
-{{< event type="Sprint" location="London (at The Mitre in Greenwich)" title="XMPP Sprint London" start_date="2026-11-06" end_date="2026-11-08" url="/2026/09/xmpp-sprint-london/" >}}
-- [XMPP Summit 30](https://xmpp.org/2026/11/xmpp-summit-30/): The XMPP Standards Foundation (XSF) is excited to announce the 30th XMPP Summit taking place in Brussels, Belgium next year - just before FOSDEM 2027. The XSF invites everyone interested in development of the XMPP protocol to attend, and discuss all things XMPP - both in person and remotely!
-- XMPP & Realtime Lounge at FOSDEM 2027 as well as the Decentralised Messaging devroom
-- 40c3: [XMPP Community members](https://xmpp.org/2026/11/xmpp-assembly-at-the-40th-chaos-communication-congress-40c3/) will have an Assembly at the [40th Chaos Communication Congress (40C3)](https://events.ccc.de/congress/2026/infos/startpage.html) from the 27th to 30th December 2026 at Hamburg Messehallen.
+{{< event type="Conference" location="Hamburg" title="XMPP Assembly at 40th Chaos Communication Congress (40C3)" start_date="2026-12-27" end_date="2026-12-30" url="/2026/11/xmpp-assembly-at-the-40th-chaos-communication-congress-40c3/" >}}
+{{< event type="Summit" location="Brussels" title="XMPP Summit 30" start_date="2027-01-28" end_date="2027-01-29" url="/2026/11/xmpp-summit-30/" >}}
+{{< event type="Conference" location="Brussels" title="XMPP & Realtime Lounge at FOSDEM 2027 + Decentralised Messaging devroom" start_date="2027-01-30" end_date="2027-01-31" url="https://fosdem.org/2027/">}}
 - The [di.day](https://di.day/en) takes place every [first Sunday of the month](https://fosstodon.org/@xmpp/116867255827209479) where the XMPP community also [promotes their solutions](https://di-day.xmpp.link/)! di.day is a mainly German initiative to help people switch to open-source and privacy-friendly solutions.
 
 See also the [XMPP Events page](/community/events/).
