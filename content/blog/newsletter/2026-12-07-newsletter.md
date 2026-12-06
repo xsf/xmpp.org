@@ -74,19 +74,22 @@ Find more [XMPP Libraries & Tools](/software/?category=libraries).
 
 ---
 
-## XSF Announcements
+## XMPP Standards Foundation (XSF) Announcements
 
-#### Board and Council Elections 2026
+#### XMPP Summit 30
 
-TBD
+The XMPP Standards Foundation (XSF) is excited to announce the [30th XMPP Summit taking place in Brussels](https://xmpp.org/2026/11/xmpp-summit-30/), Belgium next year - just before FOSDEM 2027.
+The XSF invites everyone interested in development of the XMPP protocol to attend, and discuss all things XMPP - both in person and remotely!
 
-#### Membership
+{{ TBD Image }}
 
-Being an elected member of the XMPP Standards Foundation signals a commitment to open standards and professional engagement within the XMPP community.
-Here, your membership helps position the XSF as a healthy organisation, which in itself is valuable.
-It also grants voting rights on technical and administrative matters within the XSF.
-The application is a light-weight and free of cost process and you can use your membership to get more involved more easily, too.
-If you are interested in joining the XMPP Standards Foundation as a member, please apply to our **4th quarterly** call for members admission [before November 29, 2026, 00:00 UTC](https://wiki.xmpp.org/web/Membership_Applications_Q4_2026).
+### XMPP Software comparison
+
+The [XMPP Software comparison](https://xmpp.org/software/software-comparison/) has been extend by two features: XMPP Compliance Suite status as well as direct link to each selected software if you click on its title.
+Find the XMPP software that suits you best!
+Many thanks to the contributors Asish and [cal0pteryx](https://liberapay.com/cal0pteryx/).
+
+{{ TBD Image }}
 
 ---
 
