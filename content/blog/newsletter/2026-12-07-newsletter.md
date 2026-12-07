@@ -35,7 +35,7 @@ See also the [XMPP Events page](/community/events/).
 
 - [Matthew Wild being interviewed on Prosody and Snikket](https://gultsch.video/w/jzCyAMDijjXKaNZEqCSUaG) in a bonus episode of NET⫽SPLIT. Daniel Gultsch is in London for an XMPP Sprint and interviews Matthew Wild, the developer of Prosody, about how he got started with XMPP, the early days of the XMPP Standards Foundation and his latest project 'Snikket'.
 
-{{< figure src="/images/newsletter/2026-12-07/2026-11_podcast_netsplit.png" caption="Matthew Wild in the NET⫽SPLIT interview with Daniel Gultsch." >}}
+{{< figure src="/images/newsletter/2026-12-07/2026-11_podcast_netsplit.png" caption="Matthew Wild in the NET⫽SPLIT interview with Daniel Gultsch." href="https://gultsch.video/w/jzCyAMDijjXKaNZEqCSUaG">}}
 
 ## XMPP Articles
 
