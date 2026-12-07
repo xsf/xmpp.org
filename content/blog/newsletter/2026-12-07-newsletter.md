@@ -1,6 +1,6 @@
 ---
 title: The XMPP Newsletter November 2026
-date: 2026-12-07T19:00:00
+date: 2026-12-07T20:00:00
 categories: ['Newsletter']
 summary: "In this Newsletter edition: Multiple XMPP Events upcoming, Matthew Wild interview on Prosody and Snikket, almost ten XMPP Client updates and also updates on six XEPs! And you can access a new XMPP Newsletter RSS feed."
 ---
