@@ -24,9 +24,9 @@ You can access the XMPP Newsletter now through a [dedicated RSS feed](https://xm
 
 ## XMPP Events
 
-{{< event type="Conference" location="Hamburg" title="XMPP Assembly at 40th Chaos Communication Congress (40C3)" start_date="2026-12-27" end_date="2026-12-30" url="/2026/11/xmpp-assembly-at-the-40th-chaos-communication-congress-40c3/" >}}
-{{< event type="Summit" location="Brussels" title="XMPP Summit 30" start_date="2027-01-28" end_date="2027-01-29" url="/2026/11/xmpp-summit-30/" >}}
-{{< event type="Conference" location="Brussels" title="XMPP & Realtime Lounge at FOSDEM 2027 + Decentralised Messaging devroom" start_date="2027-01-30" end_date="2027-01-31" url="https://fosdem.org/2027/">}}
+{{< event type="Conference" location="Hamburg, Germany" title="XMPP Assembly at 40th Chaos Communication Congress (40C3)" start_date="2026-12-27" end_date="2026-12-30" url="/2026/11/xmpp-assembly-at-the-40th-chaos-communication-congress-40c3/" >}}
+{{< event type="Summit" location="Brussels, Belgium" title="XMPP Summit 30" start_date="2027-01-28" end_date="2027-01-29" url="/2026/11/xmpp-summit-30/" >}}
+{{< event type="Conference" location="Brussels, Belgium" title="XMPP & Realtime Lounge at FOSDEM 2027 + Decentralised Messaging devroom" start_date="2027-01-30" end_date="2027-01-31" url="https://fosdem.org/2027/">}}
 - The [di.day](https://di.day/en) takes place every [first Sunday of the month](https://fosstodon.org/@xmpp/116867255827209479) where the XMPP community also [promotes their solutions](https://di-day.xmpp.link/)! di.day is a mainly German initiative to help people switch to open-source and privacy-friendly solutions.
 
 See also the [XMPP Events page](/community/events/).
