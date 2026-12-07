@@ -1,6 +1,6 @@
 ---
 title: The XMPP Newsletter November 2026
-date: 2026-12-07T15:00:00
+date: 2026-12-07T19:00:00
 categories: ['Newsletter']
 summary: "In this Newsletter edition: Multiple XMPP Events upcoming, Matthew Wild interview on Prosody and Snikket, almost ten XMPP Client updates and also updates on six XEPs! And you can access a new XMPP Newsletter RSS feed."
 ---
@@ -12,15 +12,15 @@ This issue covers the month of November 2026.
 
 The [XMPP Newsletter](/categories/newsletter/) is brought to you by the [XSF Communication Team](/about/xsf/comm-team/) and contributors of the XMPP community.
 
-Just like any other product or project by the XSF, the Newsletter is the result of the voluntary work of its members and contributors.
+Just like any other product or project by the XSF, the Newsletter is the result of the voluntary work of its [members and contributors](/#newsletter-contributors--translations).
 If you are happy with the services and software you may be using, please consider saying thanks, donate below or help these projects!
 
 Interested in contributing to the [XSF Communication Team](/about/xsf/comm-team/)?
 Read more [at the bottom](#help-us-to-build-the-newsletter).
 
-## Info: XMPP Newsletter only RSS Feed
+## Info: XMPP Newsletter only RSS Feed!
 
-You can access the XMPP Newsletter now through a dedicated RSS feed, too!
+You can access the XMPP Newsletter now through a [dedicated RSS feed](https://xmpp.org/categories/newsletter/index.xml)!
 
 ## XMPP Events
 
@@ -33,7 +33,9 @@ See also the [XMPP Events page](/community/events/).
 
 ## XMPP Videos and Talks
 
-- [Matthew Wild on Prosody and Snikket](https://gultsch.video/w/jzCyAMDijjXKaNZEqCSUaG) - In this special bonus episode of NET⫽SPLIT, Daniel is in London for an XMPP Sprint and interviews Matthew Wild, the developer of Prosody, about how he got started with XMPP, the early days of the XMPP Standards Foundation and his latest project 'Snikket'.
+- [Matthew Wild being interviewed on Prosody and Snikket](https://gultsch.video/w/jzCyAMDijjXKaNZEqCSUaG) in a bonus episode of NET⫽SPLIT. Daniel Gultsch is in London for an XMPP Sprint and interviews Matthew Wild, the developer of Prosody, about how he got started with XMPP, the early days of the XMPP Standards Foundation and his latest project 'Snikket'.
+
+{{< figure src="/images/newsletter/2026-12/2026-11_podcast_netsplit.png" caption="Matthew Wild in the NET⫽SPLIT interview with Daniel Gultsch." >}}
 
 ## XMPP Articles
 
@@ -43,7 +45,7 @@ See also the [XMPP Events page](/community/events/).
 
 ### XMPP Clients and Applications
 
-- [Conversations](https://conversations.im/) versions 2.21.1 through 2.21.5 introduced OAuth support, making it the first XMPP client to offer this feature. The updates also make Google push notifications available as an opt-in option in the F-Droid flavor and fix PGP-encrypted file transfers. Additionally, several minor security fixes were applied across these releases, including vulnerabilities uncovered by third-party LLM analysis. ([2.21.1](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.1), [2.21.2](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.2), [2.21.3](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.3), [2.21.4](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.4), [2.21.5](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.5))
+- [Conversations](https://conversations.im/) versions 2.21.1 through 2.21.5 introduced OAuth support, making it the first XMPP client to offer this feature. The updates also make Google push notifications available as an opt-in option in the F-Droid flavour and fix PGP-encrypted file transfers. Additionally, several minor security fixes were applied across these releases, including vulnerabilities uncovered by third-party LLM analysis. ([2.21.1](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.1), [2.21.2](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.2), [2.21.3](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.3), [2.21.4](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.4), [2.21.5](https://codeberg.org/iNPUTmice/Conversations/releases/tag/2.21.5))
 - [Fluux Messenger](https://github.com/processone/fluux-messenger/blob/main/README.md), has released versions [0.18.2](https://github.com/processone/fluux-messenger/releases/tag/v0.18.2), [0.18.3](https://github.com/processone/fluux-messenger/releases/tag/v0.18.3) and [0.19.0](https://github.com/processone/fluux-messenger/releases/tag/v0.19.0) of its modern, cross-platform XMPP client for communities and organisations. Please, go straight to the [full changelog](https://github.com/processone/fluux-messenger/blob/main/CHANGELOG.md) for all the details.
 - [Gajim](https://gajim.org/) has released version [2.7.0](https://gajim.org/posts/2026-11-03-gajim-2.7.0-released/) of its free and fully featured chat app for XMPP. This release comes with a better macOS integration, simplified message selection, and a large collection of bug fixes and general improvements. Thank you for all your contributions!
 
@@ -51,10 +53,10 @@ See also the [XMPP Events page](/community/events/).
 
 - [Kaidan](https://www.kaidan.im/) has released version [0.17.0](https://www.kaidan.im/2026/11/05/kaidan-0.17.0/) of its user-friendly and modern chat app for XMPP. This release brings two new XEP implementations: support for reporting spam/abusive senders/messages ([XEP-0377](/extensions/xep-0377.html): Blocking Command Reports) and retracting messages ([XEP-0424](/extensions/xep-0424.html): Message Retraction), among many new features and bug fixes. You can find a detailed list of new features and bugfixes in the [changelog](https://invent.kde.org/network/kaidan/-/blob/master/NEWS.md).
 - [Movim](https://mov.im/login) releases [version 0.35.5](https://mov.im/community/pubsub.movim.eu/Movim/movim-0-35-5-more-fixes-and-improvements-VFMKSB) with fixes around message editing, reactions and publication retrieval. In addition, there is a new docker image, JavaScript modernisation and Movim now publishes your avatar on the XMPP network with the open access model.
-- [Profanity](https://profanity-im.github.io/) has released versions [0.19.0](https://github.com/profanity-im/profanity/releases/tag/0.19.0) and [0.20.0](https://github.com/profanity-im/profanity/releases/tag/0.20.0) of its console based XMPP client written in C. These releases bring a rather large list of new features, bug fixes, documentation and notes on code refactoring among other interesting tid bits of information. Please make sure to read the [changelog](https://github.com/profanity-im/profanity/blob/master/CHANGELOG) for all the details. The Profanity team also published several more blogposts in a [development update 2026 catch-up series in their blog](https://profanity-im.github.io/blog/post/index.html).
+- [Profanity](https://profanity-im.github.io/) has released versions [0.19.0](https://github.com/profanity-im/profanity/releases/tag/0.19.0) and [0.20.0](https://github.com/profanity-im/profanity/releases/tag/0.20.0) of its console based XMPP client written in C. These releases bring a rather large list of new features, bug fixes, documentation and notes on code refactoring among other interesting tid bits of information. Please make sure to read the [changelog](https://github.com/profanity-im/profanity/blob/master/CHANGELOG) for all the details. The Profanity team also published several more blogposts in a development update 2026 [catch-up series in their blog](https://profanity-im.github.io/blog/post/index.html).
 - [Psi+ 1.6.1.54 through 1.6.1.168 installer](https://sourceforge.net/projects/psiplus/files/Windows/Personal-Builds/KukuRuzo/) have been released.
 - [Wimsy](https://github.com/dwd/Wimsy/blob/main/README.md), has released version [0.0.6](https://github.com/dwd/Wimsy/releases/tag/v0.0.6) of it cross-platform XMPP client built with Flutter.
-- [Cheogram](https://cheogram.com): The Cheogram Android 2.19.4-fdroid version has been rebased on a newer upstream and with many bugfixes. The [Cheogram Webclient](https://app.cheogram.com) is now in Beta after three years! Web version requires websocket support on the server, Tauri build works with standard XMPP. Snikket compatible servers are recommended here in general. Releases and Tauri builds available for free during the [beta listed as "demo"](https://mboa-dev.itch.io/cheogram).
+- [Cheogram](https://cheogram.com): The [Cheogram Android 2.19.4-fdroid version](https://f-droid.org/en/packages/com.cheogram.android/) has been rebased on a newer upstream and with many bugfixes. The [Cheogram Webclient](https://app.cheogram.com) is now in Beta after three years! Web version requires websocket support on the server, Tauri build works with standard XMPP. Snikket compatible servers are recommended here in general. Releases and Tauri builds available for free during the [beta listed as "demo"](https://mboa-dev.itch.io/cheogram).
 
 {{< figure src="/images/newsletter/2026-12/cheogram_WWW.png" caption="Cheogram Webclient impressions" >}}
 
@@ -74,7 +76,7 @@ Find more [XMPP Servers](/software/?category=servers).
 - [python-nbxmpp](https://dev.gajim.org/gajim/python-nbxmpp/-/blob/master/README.md), a Python library that provides a way for Python applications to use the XMPP network, version [7.5.0](https://gitlab.com/gajim/python-nbxmpp/-/releases/7.5.0) has been released. Full details on the [changelog](https://dev.gajim.org/gajim/python-nbxmpp/-/blob/master/ChangeLog?ref_type=heads).
 - [QXmpp](https://invent.kde.org/libraries/qxmpp/-/blob/master/README.md), the cross-platform C++ XMPP client and server library, versions [1.17.1](https://invent.kde.org/libraries/qxmpp/-/tags/v1.17.1) and [1.17.2](https://invent.kde.org/libraries/qxmpp/-/tags/v1.17.2) have been released. Full details on the [changelog](https://invent.kde.org/libraries/qxmpp/-/blob/master/CHANGELOG.md).
 - [slixmpp 1.18.0](https://blog.mathieui.net/en/slixmpp-1-18.html) has been released.
-- [strophejs](https://github.com/strophe/strophejs/blob/master/README.md), a JavaScript library for speaking XMPP via BOSH ([XEP-0124](/extensions/xep-0124.html) and [XEP-0206](/extensions/xep-0206.html)) and [WebSockets](/rfcs/#7395), version [6.0.0](https://github.com/strophe/strophejs/releases/tag/v6.0.0) has been released. The release comes with many fixes and notices on **breaking changes**. You can read the full [changelog](https://github.com/strophe/strophejs/blob/master/CHANGELOG.md) for all the details.
+- [strophejs](https://github.com/strophe/strophejs/blob/master/README.md), a JavaScript library for speaking XMPP via BOSH ([XEP-0124](/extensions/xep-0124.html) and [XEP-0206](/extensions/xep-0206.html)) and [WebSockets](/rfcs/#7395), version [6.0.0](https://github.com/strophe/strophejs/releases/tag/v6.0.0) has been released. The release comes with many fixes and notices on breaking changes. You can read the full [changelog](https://github.com/strophe/strophejs/blob/master/CHANGELOG.md) for all the details.
 - [xmpp-rs](https://gitlab.com/xmpp-rs/xmpp-rs/-/blob/main/README.md) has released [jid-0.12.4](https://gitlab.com/xmpp-rs/xmpp-rs/-/tags/jid-0.12.4), an updated version of their Jabber ID parsing library.
 - [Borogove](https://borogove.dev), the SDK that makes it easy to build your own custom chat experience on top of any Snikket-compatible server, has released alpha 2 released.
 
@@ -86,7 +88,7 @@ Find more [XMPP Libraries & Tools](/software/?category=libraries).
 
 #### XMPP Summit 30
 
-The XMPP Standards Foundation (XSF) is excited to announce the [30th XMPP Summit taking place in Brussels](https://xmpp.org/2026/11/xmpp-summit-30/), Belgium next year - just before FOSDEM 2027.
+The XMPP Standards Foundation (XSF) is excited to announce the [30th XMPP Summit](https://xmpp.org/2026/11/xmpp-summit-30/) taking place in Brussels, Belgium next year - just before FOSDEM 2027.
 The XSF invites everyone interested in development of the XMPP protocol to attend, and discuss all things XMPP - both in person and remotely!
 
 {{< figure src="/images/promo/xmpp_summit_30_source.svg" alt="The XMPP Summit 30 banner with the XMPP Logo and the date 28-29 Jan '27." >}}
@@ -184,7 +186,6 @@ Please share the news on other networks:
 - [Reddit](https://www.reddit.com/r/xmpp/)
 - [LinkedIn](https://www.linkedin.com/company/xmpp-standards-foundation/)
 - [YouTube](https://www.youtube.com/channel/UCf3Kq2ElJDFQhYDdjn18RuA)
-- [Lemmy instance (unofficial)](https://slrpnk.net/c/xmpp)
 - [XMPP Facebook page (unofficial)](https://www.facebook.com/jabber)
 
 {{< newsletter-subscribe >}}
@@ -212,20 +213,8 @@ Consider to donate to the individuals that spend their time creating this editio
 This XMPP Newsletter is produced collaboratively by the XMPP community.
 Each month's newsletter issue is drafted in this [simple pad](https://pad.nixnet.services/ohny_zvlt8sofycqic2ung).
 At the end of each month, the pad's content is merged into the [XSF GitHub repository](https://github.com/xsf/xmpp.org/milestone/3).
-We are always happy to welcome contributors.
 Do not hesitate to join the discussion in our [XSF Communications Team group chat (MUC)](xmpp:commteam@muc.xmpp.org?join) and thereby help us sustain this as a community effort.
-You have a project and want to spread the news?
-Please consider sharing your news or events here, and promote it to a large audience.
-
-Tasks we do on a regular basis:
-
-- gathering news in the XMPP universe
-- *short* summaries of news and events
-- summary of the monthly communication on extensions (XEPs)
-- review of the newsletter draft
-- preparation of media images
-- translations
-- communication via media accounts
+If you intend to spread the news, please consider sharing your news or events here and promote it to an audience of 8,000+ people.
 
 ## Unsubscribe from the XMPP Newsletter
 
