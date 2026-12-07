@@ -12,11 +12,11 @@ This issue covers the month of November 2026.
 
 The [XMPP Newsletter](/categories/newsletter/) is brought to you by the [XSF Communication Team](/about/xsf/comm-team/) and contributors of the XMPP community.
 
-Just like any other product or project by the XSF, the Newsletter is the result of the voluntary work of its [members and contributors](/#newsletter-contributors--translations).
+Just like any other product or project by the XSF, the Newsletter is the result of the voluntary work of its [members and contributors](#newsletter-contributors--translations).
 If you are happy with the services and software you may be using, please consider saying thanks, donate below or help these projects!
 
 Interested in contributing to the [XSF Communication Team](/about/xsf/comm-team/)?
-Read more [at the bottom](#help-us-to-build-the-newsletter).
+Read more [at the bottom](#help-to-publish-the-xmpp-newsletter).
 
 ## Info: XMPP Newsletter only RSS Feed!
 
@@ -35,7 +35,7 @@ See also the [XMPP Events page](/community/events/).
 
 - [Matthew Wild being interviewed on Prosody and Snikket](https://gultsch.video/w/jzCyAMDijjXKaNZEqCSUaG) in a bonus episode of NET⫽SPLIT. Daniel Gultsch is in London for an XMPP Sprint and interviews Matthew Wild, the developer of Prosody, about how he got started with XMPP, the early days of the XMPP Standards Foundation and his latest project 'Snikket'.
 
-{{< figure src="/images/newsletter/2026-12/2026-11_podcast_netsplit.png" caption="Matthew Wild in the NET⫽SPLIT interview with Daniel Gultsch." >}}
+{{< figure src="/images/newsletter/2026-12-07/2026-11_podcast_netsplit.png" caption="Matthew Wild in the NET⫽SPLIT interview with Daniel Gultsch." >}}
 
 ## XMPP Articles
 
@@ -49,7 +49,7 @@ See also the [XMPP Events page](/community/events/).
 - [Fluux Messenger](https://github.com/processone/fluux-messenger/blob/main/README.md), has released versions [0.18.2](https://github.com/processone/fluux-messenger/releases/tag/v0.18.2), [0.18.3](https://github.com/processone/fluux-messenger/releases/tag/v0.18.3) and [0.19.0](https://github.com/processone/fluux-messenger/releases/tag/v0.19.0) of its modern, cross-platform XMPP client for communities and organisations. Please, go straight to the [full changelog](https://github.com/processone/fluux-messenger/blob/main/CHANGELOG.md) for all the details.
 - [Gajim](https://gajim.org/) has released version [2.7.0](https://gajim.org/posts/2026-11-03-gajim-2.7.0-released/) of its free and fully featured chat app for XMPP. This release comes with a better macOS integration, simplified message selection, and a large collection of bug fixes and general improvements. Thank you for all your contributions!
 
-{{< figure src="/images/newsletter/2026-12/gajim-xmpp-address-completion.png" caption="Gajim adds XMPP address completion" >}}
+{{< figure src="/images/newsletter/2026-12-07/gajim-xmpp-address-completion.png" caption="Gajim adds XMPP address completion" >}}
 
 - [Kaidan](https://www.kaidan.im/) has released version [0.17.0](https://www.kaidan.im/2026/11/05/kaidan-0.17.0/) of its user-friendly and modern chat app for XMPP. This release brings two new XEP implementations: support for reporting spam/abusive senders/messages ([XEP-0377](/extensions/xep-0377.html): Blocking Command Reports) and retracting messages ([XEP-0424](/extensions/xep-0424.html): Message Retraction), among many new features and bug fixes. You can find a detailed list of new features and bugfixes in the [changelog](https://invent.kde.org/network/kaidan/-/blob/master/NEWS.md).
 - [Movim](https://mov.im/login) releases [version 0.35.5](https://mov.im/community/pubsub.movim.eu/Movim/movim-0-35-5-more-fixes-and-improvements-VFMKSB) with fixes around message editing, reactions and publication retrieval. In addition, there is a new docker image, JavaScript modernisation and Movim now publishes your avatar on the XMPP network with the open access model.
@@ -58,7 +58,7 @@ See also the [XMPP Events page](/community/events/).
 - [Wimsy](https://github.com/dwd/Wimsy/blob/main/README.md), has released version [0.0.6](https://github.com/dwd/Wimsy/releases/tag/v0.0.6) of it cross-platform XMPP client built with Flutter.
 - [Cheogram](https://cheogram.com): The [Cheogram Android 2.19.4-fdroid version](https://f-droid.org/en/packages/com.cheogram.android/) has been rebased on a newer upstream and with many bugfixes. The [Cheogram Webclient](https://app.cheogram.com) is now in Beta after three years! Web version requires websocket support on the server, Tauri build works with standard XMPP. Snikket compatible servers are recommended here in general. Releases and Tauri builds available for free during the [beta listed as "demo"](https://mboa-dev.itch.io/cheogram).
 
-{{< figure src="/images/newsletter/2026-12/cheogram_WWW.png" caption="Cheogram Webclient impressions" >}}
+{{< figure src="/images/newsletter/2026-12-07/cheogram_WWW.png" caption="Cheogram Webclient impressions" >}}
 
 Find more [XMPP Clients](/software/?category=clients).
 
@@ -99,7 +99,7 @@ The [XMPP Software comparison](https://xmpp.org/software/software-comparison/) h
 Find the XMPP software that suits you best!
 Many thanks to the contributors Asish and [cal0pteryx](https://liberapay.com/cal0pteryx/).
 
-{{< figure src="/images/newsletter/2026-12/2026-12_software_comparision.png" caption="The XMPP Software Comparison showing now the Compliance Suite status" >}}
+{{< figure src="/images/newsletter/2026-12-07/2026-12_software_comparision.png" caption="The XMPP Software Comparison showing now the Compliance Suite status" >}}
 
 ---
 
@@ -208,7 +208,7 @@ Consider to donate to the individuals that spend their time creating this editio
 - Translations:
   - [French](https://linuxfr.org/tags/xmpp/public): *Adrien 'neox' Bourmault, seveso, anubis, BAud, impromptux, Benoit Sibaud, Ysabeau and Pierre Jarillon.
   
-## Help us to build the newsletter
+## Help to publish the XMPP Newsletter
 
 This XMPP Newsletter is produced collaboratively by the XMPP community.
 Each month's newsletter issue is drafted in this [simple pad](https://pad.nixnet.services/ohny_zvlt8sofycqic2ung).
