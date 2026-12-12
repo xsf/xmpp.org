@@ -1009,7 +1009,7 @@
         "categories": [
             "library"
         ],
-        "doap": "/hosted-doap/libstrophe.doap",
+        "doap": "https://raw.githubusercontent.com/strophe/libstrophe/refs/heads/master/doap.xml",
         "name": "libstrophe",
         "platforms": [],
         "url": null
