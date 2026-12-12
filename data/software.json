@@ -937,6 +937,15 @@
         "categories": [
             "client"
         ],
+        "doap": "https://raw.githubusercontent.com/jim-ww/kage/main/kage.doap",
+        "name": "kage",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
+            "client"
+        ],
         "doap": "https://invent.kde.org/network/kaidan/-/raw/master/misc/doap.xml",
         "name": "Kaidan",
         "platforms": [],
