@@ -1,7 +1,17 @@
 {{ $packages := slice }}
 {{- range $name, $props := hugo.Data.software_list_doap -}}
     {{ $name_lower := lower $name }}
-    {{ $packages = $packages | append (dict "name" $name "name_lower" $name_lower "data" .) }}
+    {{- /* Rank apps by their Compliance Suite levels (advanced: 2, core: 1 per category), then by name */ -}}
+    {{- $compliance_score := 0 -}}
+    {{- range $level := $props.compliance_badges -}}
+        {{- if eq $level "advanced" -}}
+            {{- $compliance_score = add $compliance_score 2 -}}
+        {{- else if eq $level "core" -}}
+            {{- $compliance_score = add $compliance_score 1 -}}
+        {{- end -}}
+    {{- end -}}
+    {{ $rank := printf "%03d %s" (sub 100 $compliance_score) $name_lower }}
+    {{ $packages = $packages | append (dict "name" $name "name_lower" $name_lower "rank" $rank "data" .) }}
 {{ end }}
 
 <div class="dropdown text-center pb-3">
@@ -9,20 +19,32 @@
         <i class="fa-solid fa-plus"></i>&nbsp;Add App
     </button>
     <ul class="dropdown-menu" id="comparison-dropdown">
+        <li class="comparison-dropdown-search px-2 pb-2">
+            <input class="form-control form-control-sm" id="comparison-search" type="search" placeholder="Search apps…" aria-label="Search apps" autocomplete="off">
+        </li>
         {{ range sort $packages ".name_lower" }}
             {{ $props := .data }}
-            <li><a class="dropdown-item" role="button">{{- .name -}}</a></li>
+            <li data-has-xeps="{{- if $props.xeps -}}true{{- else -}}false{{- end -}}"><a class="dropdown-item" role="button">{{- .name -}}</a></li>
         {{- end -}}
+        <li class="d-none" id="comparison-no-results"><span class="dropdown-item-text text-body-secondary">No apps found</span></li>
     </ul>
+</div>
+<div class="d-flex flex-wrap justify-content-center column-gap-4 pb-3">
+    <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="comparison-only-apps-with-xeps" checked>
+        <label class="form-check-label" for="comparison-only-apps-with-xeps">Only list apps with XEP information</label>
+    </div>
+    <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="comparison-only-listed-xeps" checked>
+        <label class="form-check-label" for="comparison-only-listed-xeps">Only show XEPs listed by selected apps</label>
+    </div>
 </div>
 <table class="table table-hover table-bordered" id="comparison-table">
     <thead>
         <tr>
-            <th>
-                <h5 class="mb-0">Extensions</h5>
-            </th>
+            <th></th>
             {{- $names := slice -}}
-            {{ range sort $packages ".name_lower" }}
+            {{ range sort $packages ".rank" }}
                 {{- $names = append .name $names -}}
                 {{ $props := .data }}
                 <th name="{{- .name -}}" class="d-none">
@@ -36,7 +58,54 @@
             {{- end -}}
         </tr>
     </thead>
-    <tbody>
+    <tbody id="comparison-compliance">
+        <tr class="comparison-section-heading">
+            <th>
+                <h5 class="mb-0"><a class="text-reset" href="/about/compliance-suites/">Compliance Suites</a></h5>
+            </th>
+            {{- range $names -}}
+                <td class="d-none"></td>
+            {{- end -}}
+        </tr>
+        {{- $categories := slice
+            (dict "id" "core" "label" "Core Compliance" "icon" "fa-circle-check")
+            (dict "id" "im" "label" "Instant Messaging" "icon" "fa-comments")
+            (dict "id" "mobile" "label" "Mobile" "icon" "fa-mobile-screen")
+            (dict "id" "web" "label" "Web" "icon" "fa-up-right-from-square")
+            (dict "id" "av" "label" "Audio/Video Calling" "icon" "fa-phone")
+        -}}
+        {{- range $category := $categories -}}
+            <tr>
+                <td>
+                    <i class="fa-solid {{ $category.icon }}"></i>&nbsp;&nbsp;{{- $category.label -}}
+                </td>
+                {{- range $name := $names -}}
+                    {{- $level := "" -}}
+                    {{- with (index hugo.Data.software_list_doap $name).compliance_badges -}}
+                        {{- $level = index . $category.id -}}
+                    {{- end -}}
+                    <td class="d-none">
+                        {{- if eq $level "core" -}}
+                            <i class="fa-solid fa-check text-primary"></i>&nbsp;<span class="small text-body-secondary">Core</span>
+                        {{- else if eq $level "advanced" -}}
+                            <i class="fa-solid fa-check-double text-primary"></i>&nbsp;<span class="small text-body-secondary">Advanced</span>
+                        {{- else -}}
+                            <span class="small text-body-secondary">-</span>
+                        {{- end -}}
+                    </td>
+                {{- end -}}
+            </tr>
+        {{- end -}}
+    </tbody>
+    <tbody id="comparison-xeps">
+        <tr class="comparison-section-heading">
+            <th>
+                <h5 class="mb-0">Extensions</h5>
+            </th>
+            {{- range $names -}}
+                <td class="d-none"></td>
+            {{- end -}}
+        </tr>
         {{- range $xep := hugo.Data.xeplist -}}
             {{- if or (eq .type "Standards Track") (eq .type "Historical") (eq .type "Informational") -}}
                 {{- if and (ne .status "Deprecated") (ne .status "Obsolete") (ne .status "Rejected") (ne .status "Retracted") -}}

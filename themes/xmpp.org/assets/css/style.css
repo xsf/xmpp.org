@@ -407,12 +407,6 @@ button[name="show-xep-implementations"] {
     background-color: #fff;
     color: #515d64;
 }
-.software-details-xeps {
-    display: block;
-    border: none;
-    width: 100%;
-    height: 1500px;
-}
 .header-packages h1 {
     font-size: 1.8rem;
     text-align: left;
@@ -449,6 +443,13 @@ button[name="show-xep-implementations"] {
 #comparison-dropdown {
     max-height: 300px;
     overflow-y: auto;
+}
+.comparison-dropdown-search {
+    position: sticky;
+    top: -0.5rem;
+    z-index: 1;
+    padding-top: 0.5rem;
+    background-color: var(--bs-dropdown-bg);
 }
 #comparison-table tr td:not(:first-child) {
     text-align: center;

@@ -34,7 +34,7 @@ def process(input_url: str) -> None:
         social_share.decompose()
 
     # Add body padding
-    article["style"] = "padding: 2em;"
+    article["style"] = "padding: 1rem;"
 
     # Change color and text decoration of heading
     header_box = article.find("div", {"class": "header-internal"})
@@ -53,7 +53,7 @@ def process(input_url: str) -> None:
     for figure in figures:
         img = figure.find("img")
         if img is not None:
-            img["style"] = "max-width: 100%;"
+            img["style"] = "width: 100%; border-radius: 0.4rem; overflow: hidden;"
 
     with Path("newsletter-mail.html").open("w", encoding="utf-8") as html_file:
         html_file.write(str(article))

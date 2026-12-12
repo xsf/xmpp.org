@@ -33,6 +33,21 @@ document.addEventListener("DOMContentLoaded", () => {
     for (const button of document.getElementsByName("remove-from-comparison")) {
       button.addEventListener("click", remove_from_comparison);
     }
+    const comparison_search = document.getElementById("comparison-search");
+    comparison_search.addEventListener("input", filter_comparison_apps);
+    // Focus the search field when the dropdown opens and start with a full list
+    comparison_search.closest(".dropdown").addEventListener("shown.bs.dropdown", () => {
+      comparison_search.focus();
+    });
+    comparison_search.closest(".dropdown").addEventListener("hidden.bs.dropdown", () => {
+      comparison_search.value = "";
+      filter_comparison_apps();
+    });
+    document.getElementById("comparison-only-apps-with-xeps").addEventListener("change", filter_comparison_apps);
+    document.getElementById("comparison-only-listed-xeps").addEventListener("change", filter_comparison_xeps);
+    window.addEventListener("popstate", set_comparison_apps_from_url);
+    filter_comparison_apps();
+    set_comparison_apps_from_url();
   }
 
   if (window.location.pathname == "/extensions/") {
@@ -68,8 +83,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   initialize_bootstrap_tooltips()
-
-  software_resize_extensions_collapse();
 });
 
 function initialize_bootstrap_tooltips() {
@@ -527,42 +540,86 @@ function software_filter_list() {
 
 // Page: /software/software-comparison/
 function add_to_comparison(event) {
-  let name = event.srcElement.innerHTML;
-  let col_index = 0;
-  let cells = document.querySelectorAll("#comparison-table thead tr th");
-  cells.forEach(function(cell) {
-    if (cell.getAttribute("name") == name) {
-      col_index = cell.cellIndex + 1;
+  const name = event.target.textContent;
+  const header = Array.from(document.querySelectorAll("#comparison-table thead tr th[name]"))
+    .find(cell => cell.getAttribute("name") == name);
+  if (header) {
+    set_comparison_column_visibility(header, true);
+    update_comparison_url();
+  }
+  filter_comparison_xeps();
+}
+
+function set_comparison_column_visibility(header, visible) {
+  const col_index = header.cellIndex + 1;
+  document.querySelectorAll("#comparison-table tr > :nth-child(" + col_index + ")").forEach(
+    element => element.classList.toggle("d-none", !visible)
+  )
+}
+
+function get_comparison_selected_apps() {
+  return Array.from(document.querySelectorAll("#comparison-table thead tr th[name]"))
+    .filter(cell => !cell.classList.contains("d-none"))
+    .map(cell => cell.getAttribute("name"));
+}
+
+function set_comparison_apps_from_url() {
+  // Show exactly the apps given via "app" query parameters (e.g. ?app=Dino&app=Gajim)
+  const apps = new URLSearchParams(window.location.search).getAll("app");
+  for (const cell of document.querySelectorAll("#comparison-table thead tr th[name]")) {
+    const visible = apps.includes(cell.getAttribute("name"));
+    if (visible == cell.classList.contains("d-none")) {
+      set_comparison_column_visibility(cell, visible);
     }
-  })
-  document.querySelectorAll("#comparison-table thead tr th:nth-child(" + col_index + ")").forEach(
-    element => element.classList.remove("d-none")
-  )
-  document.querySelectorAll("#comparison-table tbody tr td:nth-child(" + col_index + ")").forEach(
-    element => element.classList.remove("d-none")
-  )
+  }
+  filter_comparison_xeps();
+}
+
+function update_comparison_url() {
+  // Keep the selected apps in the URL, so that comparisons can be shared
+  const params = new URLSearchParams(window.location.search);
+  params.delete("app");
+  for (const name of get_comparison_selected_apps()) {
+    params.append("app", name);
+  }
+  const query = params.toString();
+  const url = window.location.pathname + (query ? "?" + query : "");
+  if (url != window.location.pathname + window.location.search) {
+    history.pushState(null, "", url);
+  }
+}
+
+function filter_comparison_apps() {
+  const query = document.getElementById("comparison-search").value.trim().toLowerCase();
+  const only_apps_with_xeps = document.getElementById("comparison-only-apps-with-xeps").checked;
+  let matches = 0;
+  for (const link of document.querySelectorAll("#comparison-dropdown a.dropdown-item")) {
+    const visible = link.textContent.toLowerCase().includes(query)
+      && (!only_apps_with_xeps || link.parentElement.dataset.hasXeps == "true");
+    link.parentElement.classList.toggle("d-none", !visible);
+    if (visible) {
+      matches++;
+    }
+  }
+  document.getElementById("comparison-no-results").classList.toggle("d-none", matches > 0);
 }
 
 function remove_from_comparison(event) {
-  let col_index = event.srcElement.closest("TH").cellIndex + 1;
-  document.querySelectorAll("#comparison-table thead tr th:nth-child(" + col_index + ")").forEach(
-    element => element.classList.add("d-none")
-  )
-  document.querySelectorAll("#comparison-table tbody tr td:nth-child(" + col_index + ")").forEach(
-    element => element.classList.add("d-none")
-  )
+  set_comparison_column_visibility(event.target.closest("th"), false);
+  update_comparison_url();
+  filter_comparison_xeps();
 }
 
-// Page: /software/<app>/
-function software_resize_extensions_collapse() {
-  // Resize DOAP iframe in software details view
-  let extensions_collapse = document.getElementById("extensions-collapse");
-  if (extensions_collapse) {
-    extensions_collapse.addEventListener("shown.bs.collapse", function () {
-      let frame = document.getElementById("doap-iframe");
-      if (frame) {
-        frame.style.height = frame.contentWindow.document.documentElement.scrollHeight + 20 + 'px';
-      }
-    });
+function filter_comparison_xeps() {
+  // Hide XEPs which are not listed by any of the selected apps.
+  // All XEPs are shown as long as no app is selected.
+  const only_listed_xeps = document.getElementById("comparison-only-listed-xeps").checked;
+  const selected_columns = Array.from(document.querySelectorAll("#comparison-table thead tr th:not(:first-child)"))
+    .filter(cell => !cell.classList.contains("d-none"))
+    .map(cell => cell.cellIndex);
+  const filter_active = only_listed_xeps && selected_columns.length > 0;
+  for (const row of document.querySelectorAll("#comparison-xeps tr:not(.comparison-section-heading)")) {
+    const listed = selected_columns.some(col_index => row.cells[col_index].childElementCount > 0);
+    row.classList.toggle("d-none", filter_active && !listed);
   }
 }

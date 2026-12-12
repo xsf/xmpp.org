@@ -439,6 +439,13 @@
         "url": "https://github.com/dojo/dojox"
     },
     {
+        "categories": ["client"],
+        "doap": "https://raw.githubusercontent.com/ducko-im/ducko/main/ducko.doap",
+        "name": "Ducko",
+        "platforms": [],
+        "url": null
+    },
+    {
         "categories": [
             "library"
         ],
@@ -975,10 +982,14 @@
     },
     {
         "categories": [
-            "client"
+            "client",
+            "component",
+            "integrated-platform",
+            "library",
+            "tool"
         ],
-        "doap": "/hosted-doap/libervia.doap",
-        "name": "Libervia (formerly Salut \u00e0 Toi)",
+        "doap": "https://www.goffi.org/forge/goffi/libervia-backend/raw/branch/main/libervia.doap",
+        "name": "Libervia",
         "platforms": [],
         "url": null
     },
@@ -1087,6 +1098,15 @@
         ],
         "doap": "https://raw.githubusercontent.com/miranda-ng/miranda-ng/master/docs/miranda.doap",
         "name": "Miranda NG",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
+            "integrated-platform"
+        ],
+        "doap": "https://www.mirrorfly.com/doap/mirrorfly.doap",
+        "name": "MirrorFly",
         "platforms": [],
         "url": null
     },
@@ -1671,6 +1691,15 @@
     },
     {
         "categories": [
+            "client"
+        ],
+        "doap": "https://raw.githubusercontent.com/CyberHayq/Tatrak/main/tatrak.doap",
+        "name": "Tatrak",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
             "server"
         ],
         "doap": "https://raw.githubusercontent.com/tigase/tigase-server/master/tigase-server.doap",
@@ -1852,6 +1881,15 @@
     },
     {
         "categories": [
+            "client"
+        ],
+        "doap": "https://raw.githubusercontent.com/dwd/Wimsy/main/doap.xml",
+        "name": "Wimsy",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
             "server"
         ],
         "doap": null,
@@ -1953,6 +1991,15 @@
         ],
         "doap": "https://raw.githubusercontent.com/nioc/xmpp-web/master/doap.xml",
         "name": "XMPP Web",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
+            "tool"
+        ],
+        "doap": "https://raw.githubusercontent.com/brokenstring314/xmpp-bot-gateway/main/xmpp-bot-gateway.doap",
+        "name": "xmpp-bot-gateway",
         "platforms": [],
         "url": null
     },
@@ -2112,8 +2159,14 @@
         "name": "Zerta",
         "platforms": [],
         "url": null
+    },
+    {
+        "categories": [
+            "client"
+        ],
+        "doap": "https://git.uuxo.net/UUXO/zync/raw/branch/main/zync.doap",
+        "name": "Zync",
+        "platforms": [],
+        "url": null
     }
 ]
-
-
-

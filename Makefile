@@ -19,7 +19,7 @@ clean:
 
 serve:
 	uv sync
-	pre-commit install
+	uv run pre-commit install
 	uv run xmpp_org build_xep_list
 	uv run xmpp_org build_rfc_list
 	uv run xmpp_org build_software_list
