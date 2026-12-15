@@ -1,6 +1,6 @@
 ---
 title: Welcome new XSF Board and Council 2026 / 2027
-date: 2026-12-09T17:00:00
+date: 2026-12-15T17:00:00
 categories: ["XSF Organisational"]
 author: XSF Secretary
 ---
@@ -8,7 +8,7 @@ author: XSF Secretary
 The elections for both [Board of Directors](/about/xmpp-standards-foundation/#board) and [XMPP Council](/about/xmpp-standards-foundation/#council) have been held on November 26th, 2026.
 The voting results can be found in the [XMPP Wiki](https://wiki.xmpp.org/web/Board_and_Council_Elections_2026).
 
-## XSF Board of Directors
+### XSF Board of Directors
 
 The 2026/2027 term members for the [XSF Board of Directors](/about/xmpp-standards-foundation/#board) will be the following:
 
@@ -18,7 +18,7 @@ The 2026/2027 term members for the [XSF Board of Directors](/about/xmpp-standard
   - [Guus der Kinderen](https://wiki.xmpp.org/web/Guus_der_Kinderen_for_Board_2026)
   - [Ralph Meijer](https://wiki.xmpp.org/web/Ralph_Meijer_for_Board_2025)
  
-## XSF Council
+### XSF Council
 
 The 2026/2027 term members for the [XSF Council](/about/xmpp-standards-foundation/#council) will be the following:
   
@@ -28,18 +28,18 @@ The 2026/2027 term members for the [XSF Council](/about/xmpp-standards-foundatio
   - [Marvin Wißfeld](https://wiki.xmpp.org/web/User:Larma/Council_Candidacy_2026)
   - [Stephen Paul Weber](https://wiki.xmpp.org/web/User:Singpolyma/Council_Candidacy_2026)
 
-Find the full organisational overview.
+Find the full [organisational overview](/about/xmpp-standards-foundation/).
 Congratulations to everyone!
 
 ### Become a member of the XMPP Standards Foundation
 
 Every year the members of the XMPP Standards Foundation get together to vote on the current quarter’s [new and renewing members](/community/membership/).
-Being an elected member of the XMPP Standards Foundation signals a commitment to open standards and professional engagement in / with the XMPP community.
+Being an elected member of the XMPP Standards Foundation signals a commitment to open standards and professional engagement within the XMPP community.
 Here, your membership helps position the XMPP Standards Foundation as a healthy organization, which in itself is valuable.
 It also grants voting rights on technical and administrative matters within the XMPP Standards Foundation.
 
 The application is a light-weight and free of cost process and you can use your membership to get more involved more easily, too.
-If you are interested in joining the XMPP Standards Foundation as a member, you can do this four times a year for the latest quarterly [application period](https://wiki.xmpp.org/web/Membership_Applications).
+If you are interested in joining the XMPP Standards Foundation as a member, you can do this four times a year for the latest quarterly [application period](https://xmpp.org/community/membership/).
 
 ### Become a sponsor of the XMPP Standards Foundation
 
