@@ -1,6 +1,6 @@
 ---
 title: Welcome new XSF Board and Council 2026 / 2027
-date: 2026-12-15T17:00:00
+date: 2026-12-19T17:00:00
 categories: ["XSF Organisational"]
 author: XSF Secretary
 ---
