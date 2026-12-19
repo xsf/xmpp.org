@@ -1261,6 +1261,16 @@
     },
     {
         "categories": [
+            "component",
+            "library"
+        ],
+        "doap": "https://raw.githubusercontent.com/Paymos-labs/xmpp-paymos/main/paymos-xmpp.doap",
+        "name": "Paymos XMPP Bridge",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
             "library"
         ],
         "doap": "https://raw.githubusercontent.com/mierenhoop/picomemo/refs/heads/master/project.doap",
