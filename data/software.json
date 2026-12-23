@@ -2187,5 +2187,14 @@
         "name": "Zync",
         "platforms": [],
         "url": null
+    },
+    {
+        "categories": [
+            "client"
+        ],
+        "doap": "https://raw.githubusercontent.com/ndregil/InChat/main/inchat.doap",
+        "name": "InChat",
+        "platforms": [],
+        "url": null
     }
 ]
