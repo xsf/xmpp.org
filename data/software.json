@@ -668,6 +668,15 @@
         "categories": [
             "client"
         ],
+        "doap": "https://raw.githubusercontent.com/ndregil/InChat/main/inchat.doap",
+        "name": "InChat",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
+            "client"
+        ],
         "doap": null,
         "name": "Instantbird",
         "platforms": [
@@ -2185,15 +2194,6 @@
         ],
         "doap": "https://git.uuxo.net/UUXO/zync/raw/branch/main/zync.doap",
         "name": "Zync",
-        "platforms": [],
-        "url": null
-    },
-    {
-        "categories": [
-            "client"
-        ],
-        "doap": "https://raw.githubusercontent.com/ndregil/InChat/main/inchat.doap",
-        "name": "InChat",
         "platforms": [],
         "url": null
     }
