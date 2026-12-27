@@ -2158,6 +2158,15 @@
         "categories": [
             "client"
         ],
+        "doap": "https://raw.githubusercontent.com/yarthorn/android/main/yarthorn.doap",
+        "name": "Yarthorn",
+        "platforms": [],
+        "url": null
+    },
+    {
+        "categories": [
+            "client"
+        ],
         "doap": null,
         "name": "YateClient",
         "platforms": [
