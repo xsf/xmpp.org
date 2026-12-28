@@ -86,7 +86,7 @@
         "categories": [
             "client"
         ],
-        "doap": "https://astrachat.com/astrachat-clients.xml",
+        "doap": "https://raw.githubusercontent.com/rockliffe/astrachat-desktop-release/main/astrachat-clients.xml",
         "name": "AstraChat XMPP Client",
         "platforms": [],
         "url": null
