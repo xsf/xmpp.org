@@ -48,7 +48,7 @@ Find more [XMPP Clients](/software/?category=clients).
 
 ### XMPP Servers
 
-- 
+- [Lonewolf 0.4](https://github.com/lonewolf-im/lonewolf/releases/tag/v0.4.5) has been released. This release adds built-in chat rooms, user blocking and support for external components.
 
 Find more [XMPP Servers](/software/?category=servers).
 
