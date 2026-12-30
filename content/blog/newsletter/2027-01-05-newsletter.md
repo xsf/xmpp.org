@@ -44,7 +44,7 @@ See also the [XMPP Events page](/community/events/).
 
 - [Another.IM](https://another.im/) wraps up the year with a good hand of updates: improved device verification, workspace synchronization, new privacy controls, Telegram bot web apps and link handling, custom sticker packs, and Webxdc games, including Quake III Arena. After all, efficiency and fun are not mutually exclusive. Check out the [release notes](https://dev.another.im/another-im/anotherim-js/releases). May your chats be merry and encrypted!
 
- {{< figure src="/images/newsletter/Hand-Drawn%20Cat%20Card%20Spread.png" caption="Another.IM December 2026 updates" >}}
+ {{< figure src="/images/newsletter/anotherim-hand-drawn-cat.png" caption="Another.IM December 2026 updates" >}}
 
 Find more [XMPP Clients](/software/?category=clients).
 
